@@ -1,0 +1,426 @@
+/* ==========================================================================
+   KICKOFF - Main Stylesheet (Global English Version - Fully Responsive)
+   ========================================================================== */
+
+/* إعدادات عامة وتصفير الهوامش وتحديد اتجاه الموقع */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: #0B0C10;
+    color: #ffffff;
+    direction: ltr; /* التوجيه العالمي من اليسار لليمين */
+    text-align: left;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* الهيدر */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #0B0C10;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #0B0C10;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+    color: #0B0C10;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #8f8f8f;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-right: 15px; /* هامش متناسق مع اتجاه اليسار لليمين */
+}
+
+/* البانر الرئيسي - تم التطوير لسنترة الصورة وتوضيح النصوص */
+.hero-section {
+    height: 80vh;
+    background-image: url("images/store3.png");    
+    background-size: cover;
+    background-position: center top; /* يضمن عدم قص رؤوس اللاعبين في الشاشات العريضة */
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+    position: relative; /* مهم جداً لتثبيت طبقة التعتيم */
+}
+
+/* طبقة تعتيم احترافية عشان الكلام الأبيض ينطق فوق صورة اللاعبين */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); 
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; /* يرفع المحتوى فوق طبقة التعتيم */
+}
+
+.hero-content .subtitle {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #ffffff;
+    color: #0B0C10;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: #0B0C10;
+    color: #ffffff;
+}
+
+/* العناوين الرئيسية للسيكشن */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    position: relative;
+    color: #ffffff;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #ffffff;
+    margin: 10px auto 0;
+}
+
+/* ------------------------------------------ */
+/* تنسيق نظام الـ Tabs والمنتجات الجديد */
+/* ------------------------------------------ */
+.main-products-section {
+    padding: 60px 8%;
+    background-color: #0B0C10;
+}
+
+/* حاوية الاختيارات الاحترافية */
+.tab-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    background: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-btn:hover, .tab-btn.active {
+    background-color: #ffffff;
+    color: #0B0C10;
+    border-color: #ffffff;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.15);
+}
+
+/* شبكة عرض كروت المنتجات */
+.products-display-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+/* كارت المنتج الاحترافي الناعم */
+.product-item-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: opacity 0.4s ease, transform 0.3s ease;
+    opacity: 1;
+}
+
+.product-item-card:hover {
+    transform: translateY(-5px);
+}
+
+.prod-img-box {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+}
+
+.prod-details {
+    padding: 20px;
+    text-align: center;
+    background: #ffffff;
+    color: #0B0C10;
+}
+
+.prod-details h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.prod-price {
+    font-size: 16px;
+    font-weight: 900;
+}
+
+/* ==========================================================================
+   ULTRA MODERN FOOTER STYLE
+   ========================================================================== */
+.main-footer {
+    background-color: #ffffff;
+    color: #0B0C10;
+    padding: 60px 8% 20px 8%;
+    margin-top: 60px;
+    border-top: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.footer-column h4::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: #0B0C10;
+    margin-top: 5px;
+}
+
+.footer-logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-col p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #8f8f8f;
+    padding-left: 5px; /* حركة خفيفة جهة اليمين لتناسب الـ ltr */
+}
+
+/* السوشيال ميديا وطرق الدفع */
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    width: 36px;
+    height: 36px;
+    background: #0B0C10;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: #8f8f8f;
+    color: #0B0C10;
+    transform: translateY(-3px);
+}
+
+.payment-methods {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.payment-badge {
+    background: #f1f1f1;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+    color: #333;
+    border: 1px solid #e0e0e0;
+}
+
+/* حقوق النشر السفليّة */
+.footer-bottom {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #777;
+    font-weight: 600;
+}
+
+/* ========================================== */
+/* تنسيقات الشاشات الصغيرة (الموبايل والتابلت) */
+/* ========================================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .icon-btn {
+        margin: 0 10px;
+    }
+
+    /* تعديل التجاوب الخاص بالـ Hero وصورة اللاعبين على التلفون */
+    .hero-section {
+        height: 60vh; /* تقليل الارتفاع ليناسب شاشة الموبايل الطولية */
+        background-position: center center; /* سنترة وجوه اللاعبين في منتصف الشاشة تماماً */
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .main-products-section {
+        padding: 40px 5%;
+    }
+
+    .tab-container {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .tab-btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+
+    .prod-img-box {
+        height: 300px;
+    }
+
+    .main-footer {
+        padding: 40px 5% 20px 5%;
+        text-align: center;
+    }
+    
+    .footer-column h4::after {
+        margin: 5px auto 0 auto;
+    }
+    
+    .footer-socials, .payment-methods {
+        justify-content: center;
+    }
+    
+    .footer-column ul li a:hover {
+        padding-left: 0;
+    }
+}

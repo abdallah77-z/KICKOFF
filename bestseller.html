@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKOFF - Best Seller</title>
+    <!-- ربط ملف الـ CSS المطور الخاص بالصفحة -->
+    <link rel="stylesheet" href="bestseller-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght=300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">KICKOFF</div>
+        <nav class="nav-links">
+            <a href="index.html">Main</a>
+            <a href="bestseller.html" class="active">Best Seller</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-icons">
+            <button class="icon-btn">🛒</button>
+            <button class="icon-btn">🔍</button>
+        </div>
+    </header>
+
+    <section class="products-section">
+        <h2 class="section-title">Best Seller</h2>
+        
+        <!-- شريط الفلترة الاحترافي المعدل والمترجم -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterCategory('all')">All</button>
+            <button class="filter-btn" onclick="filterCategory('jerseys')">Football Jerseys</button>
+            <button class="filter-btn" onclick="filterCategory('boots')">Football Boots</button>
+            <button class="filter-btn" onclick="filterCategory('sportswear')">Sportswear</button>
+        </div>
+
+        <div class="products-grid">
+            
+            <!-- كارت منتج 1 (تيشرتات كورة) -->
+            <div class="product-card" data-category="jerseys">
+                <div class="product-img-wrapper">
+                    <span class="badge">New</span>
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/messi.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Argentina Kit</h3>
+                    <p class="price">450 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 2 (ملابس رياضية) -->
+            <div class="product-card" data-category="sportswear">
+                <div class="product-img-wrapper">
+                    <span class="badge sale">Sale</span>
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/madrid.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>RealMadrid Training Wear</h3>
+                    <p class="price"><span class="old-price">600 L.E.</span> 390 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 3 (تيشرتات كورة) -->
+            <div class="product-card" data-category="jerseys">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/roma.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Roma Kit</h3>
+                    <p class="price">425 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 4 (تيشرتات كورة) -->
+            <div class="product-card" data-category="jerseys">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/acmilan.png');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Ac Milan Kit</h3>
+                    <p class="price"><span class="old-price">500 L.E.</span> 450 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 5 (تيشرتات كورة) -->
+            <div class="product-card" data-category="jerseys">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/juventus.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Juventus Kit</h3>
+                    <p class="price">425 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 6 (ملابس رياضية) -->
+            <div class="product-card" data-category="sportswear">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/nikesport1.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Nike Sportswear</h3>
+                    <p class="price">950 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 7 (تيشرتات كورة) -->
+            <div class="product-card" data-category="jerseys">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/barcelona.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Barcelona Kit</h3>
+                    <p class="price">425 L.E.</p>
+                </div>
+            </div>
+
+            <!-- كارت منتج 8 (مثال لقسم الأحذية الرياضية - تقدر تغير صورته واسمه) -->
+            <div class="product-card" data-category="boots">
+                <div class="product-img-wrapper">
+                    <div class="product-overlay">
+                        <button class="quick-add-btn">Add to Cart 🛒</button>
+                    </div>
+                    <div class="product-img" style="background-image: url('images/Adidas Predator Elite.jpg');"></div>
+                </div>
+                <div class="product-info">
+                    <h3>Adidas Predator Elite</h3>
+                    <p class="price">1,350 L.E.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column about-col">
+                <h3 class="footer-logo">KICKOFF</h3>
+                <p>Your ultimate destination for premium football jerseys, athletic wear, and professional sports gear. Stay unique, stay athletic.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Main</a></li>
+                    <li><a href="bestseller.html">Best Seller</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Football Jerseys</a></li>
+                    <li><a href="#">Sportswear</a></li>
+                    <li><a href="#">Football Boots</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="footer-socials">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <div class="payment-methods">
+                    <span class="payment-badge">Visa</span>
+                    <span class="payment-badge">Mastercard</span>
+                    <span class="payment-badge">Cash</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KICKOFF. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- سكربت الفلترة الذكي لتبديل الأقسام فوراً دون مغادرة الصفحة -->
+    <script>
+        function filterCategory(category) {
+            // 1. تفعيل الاستايل النشط للزر المختار
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // 2. فلترة المنتجات بناءً على التصنيف المحدد
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = "block";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

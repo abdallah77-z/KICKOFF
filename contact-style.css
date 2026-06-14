@@ -1,0 +1,441 @@
+/* ==========================================================================
+   KICKOFF - Ultra Professional Contact Us Style (Global English Version)
+   ========================================================================== */
+
+/* إعدادات عامة وتصفير الهوامش وتحديد اتجاه الموقع */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: #0B0C10;
+    color: #ffffff;
+    direction: ltr; /* التوجيه العالمي من اليسار لليمين */
+    text-align: left;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* الهيدر الاحترافي */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #0B0C10;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #0B0C10;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+    color: #0B0C10;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #8f8f8f;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin-right: 15px; /* تعديل الهامش ليتناسب مع اتجاه اليسار لليمين */
+}
+
+/* سيكشن صفحة اتصل بنا الاحترافي */
+.contact-section {
+    padding: 80px 8%;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    position: relative;
+    color: #ffffff;
+    font-weight: 900;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #ffffff;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* الحاوية الرئيسية المقسمة لجزئين */
+.contact-wrapper {
+    display: flex;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* 1. كارت معلومات التواصل والسوشيال ميديا */
+.contact-info-card {
+    flex: 1;
+    background-color: #12141C;
+    color: #ffffff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+
+.info-header h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.info-header p {
+    color: #8f8f8f;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.info-details {
+    margin: 40px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.info-item i {
+    font-size: 20px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 12px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-item p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* مربع قنوات التواصل الاجتماعي */
+.social-box {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #ffffff;
+    color: #0B0C10;
+    transform: translateY(-5px);
+}
+
+/* 2. فورم التواصل */
+.contact-form-container {
+    flex: 1.4;
+    padding: 40px;
+    background: #ffffff;
+    color: #0B0C10;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 700;
+    font-size: 14px;
+    color: #0B0C10;
+    letter-spacing: 0.5px;
+}
+
+.form-group input, 
+.form-group textarea {
+    padding: 14px 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: 'Cairo', sans-serif;
+    background: #f8f9fa;
+    color: #0B0C10;
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    text-align: left; /* توحيد محاذاة كافة المدخلات إلى اليسار */
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #0B0C10;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(11, 12, 16, 0.05);
+}
+
+/* زر الإرسال الاحترافي العريض */
+.contact-btn {
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    background-color: #0B0C10;
+    color: #ffffff;
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(11, 12, 16, 0.15);
+}
+
+.contact-btn:hover {
+    background-color: #8f8f8f;
+    color: #0B0C10;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   ULTRA MODERN FOOTER STYLE
+   ========================================================================== */
+.main-footer {
+    background-color: #ffffff;
+    color: #0B0C10;
+    padding: 60px 8% 20px 8%;
+    margin-top: 60px;
+    border-top: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.footer-column h4::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: #0B0C10;
+    margin-top: 5px;
+}
+
+.footer-logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.about-col p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #8f8f8f;
+    padding-left: 5px;
+}
+
+/* السوشيال ميديا وطرق الدفع */
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-socials a {
+    width: 36px;
+    height: 36px;
+    background: #0B0C10;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    background-color: #8f8f8f;
+    color: #0B0C10;
+    transform: translateY(-3px);
+}
+
+.payment-methods {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.payment-badge {
+    background: #f1f1f1;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+    color: #333;
+    border: 1px solid #e0e0e0;
+}
+
+/* حقوق النشر السفليّة */
+.footer-bottom {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #777;
+    font-weight: 600;
+}
+
+/* ========================================== */
+/* شاشات الموبايل والتابلت المتجاوبة بالكامل */
+/* ========================================== */
+@media (max-width: 900px) {
+    .contact-wrapper {
+        flex-direction: column;
+    }
+    
+    .contact-info-card {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .icon-btn {
+        margin: 0 10px;
+    }
+
+    .contact-section {
+        padding: 40px 5%;
+    }
+
+    .contact-info-card, 
+    .contact-form-container {
+        padding: 30px 20px;
+    }
+
+    .main-footer {
+        padding: 40px 5% 20px 5%;
+        text-align: center;
+    }
+
+    .footer-column h4::after {
+        margin: 5px auto 0 auto;
+    }
+
+    .footer-socials, .payment-methods {
+        justify-content: center;
+    }
+
+    .footer-column ul li a:hover {
+        padding-left: 0;
+    }
+}
